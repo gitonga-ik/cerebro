@@ -52,6 +52,7 @@ INSTALLED_APPS = [
     
     # Apps
     "apps.accounts.apps.AccountsConfig",
+    "apps.cerebro.apps.CerebroConfig"
 ]
 
 MIDDLEWARE = [
