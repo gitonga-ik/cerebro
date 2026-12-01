@@ -1,8 +1,10 @@
 from django.urls import path
 from .views import *
 
-app_name = "apps.accounts"
+app_name = "accounts"
 
 urlpatterns = [
-    # path('/', admin.site.urls),
+    path("register/", user_register, name = "register"),
+    path("login/", user_login, name = "login"),
+    path("logout/", user_logout, name = "logout")
 ]
