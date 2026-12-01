@@ -1,0 +1,824 @@
+<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" style="background: transparent; background-color: transparent;" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="805px" height="571px" viewBox="0 0 805 571" id="ge-svg-fJaSH_a1BiYd7_5tR7Y-" content="&lt;mxfile&gt;&lt;diagram id=&quot;4wwTJx-MmqAJ-SaUJEz5&quot; name=&quot;Page-1&quot;&gt;7VxZc6M4EP41rtp9SIob85hrjqqkdirZK09TCihYM4C8Qkzs+fUrgYQRJg62BXh2Ni9GjWig1f2pLzKzr9LVewKWizscwWRmGdFqZl/PLMs0Aov9cMq6oni2XxFigiIxaUN4QN+hvFJQCxTBXJlIMU4oWqrEEGcZDKlCA4TgF3XaM07Uuy5BDLcIDyFItql/oYguKurcNTb0DxDFC3ln0xBnUiAnC0K+ABF+aZDsm5l9RTCm1VG6uoIJF56US3Xdu1fO1g9GYEb7XHBLbsHiK/0SgM+f14XzAT3FzlkHF0HK6VrK4GWBKHxYgpCPX9g6z+zLBU0TNjLZIciXleSf0Qqym11WDL6BpBAMBAESCleNm4jnfA9xCilZsymLhiidwK2ue9nIvaYJNq4jxkK7amEDsexxzXsjGXYghLOHoLyKL4y21GVbcrggIdzBy9qSMGf7IIYZzqAqYHYDsv6bDQw5eOSDc1cOr1fNk9frehRdcBPYMGWUd4i/eHlemBMgMaQ7HtfpXisCE0DRN1Uc2uVu9VFQZlpLflikyUVIMWHvxpUNMTO+BU8w+YRzRBHO2JQnTClOGxMuEhTzExS31BoXNEEZvKqBxehS7XsQIRxz7IPkIDX3jC0ttw1FyR0JKULJncGUfK5Rye1DldycRMn9KZXctH5ewZuv2Mg4krd/BHhJcIxyOhC6mKbVgpdgKHixXY1q7oy0iUYgX3CvRjCpdT5MQJ6jUFF7s7/a2/aUau8Es6bXDJ6kDI3tBdm5lC3xl+bQ8g6FAYSMISQdlpGiKOI8LgnM0XfxKFzyS4wyWr65ezlzr/kMTIEwtDO7015mlgdSbmkJLU83RygLkyKCNTFWpohRTxvrXCZxyZlxbtlSwjLseX0hBfNP/G0bnq1y+ZnZskn8/JxDuqUH9RMeYaQ6Pd0f3UgndX1ljHm4kXoTG6npnqqNGufG3DUVG3N7m6g0ymAsm3T6eCmMD1rmfI3eiNdLd+ZjlqMIKubQWKI/lgkGEaPd3X/kdwlBpsv9CFT3w3VV78P2hvI+LF8jsPn7AtsK0RrX2HED1thog2p8sHGwD3PMBwJDc1owdI4EQ6t7yUb0WLxT9lhM01Q9luD1hWzB4fD454+Nf/fwG4Iv5S0pguVbNpHQABkHxxhmkAAK+XEO45RNrBb7EKgMtqGyjswEl/lc9Qpte7Bsp6ERK4NDsbLGx8cmPO7GygY8Pjahc0+s7Mxo5Awj6TaaluT98XTSjJOnlk32h1OpIZPB6UmDaV32kq6if0JoGoyNpn9WWEqLFBP2m0KQFwRyuMwPgkq/AyoNFSoDs5XU8na498e5lTqTWmbHQvzvVw7qV9rH+pWTZMK6kK9EuXxZOiibp/H+KXiF+TLECc9cX3DJxk+/sNdjAjPkz68VFoq57CjeBtAD4NQTF76rHsvTirK266kua/8IXjKZq/6Uev1wCGzugIhhIPiKQOaoMtozykBSynaJibaaQiuonwcq+tZBvv7K2eipkVsc84fSlg+Zq6LzW8Ve1x5s49Lp45t7J0Sm7Wmogt3J6r29AtoJy475OufvHaX69PyNpgbPHUzPLZ16vncwe1oVjWmdLetoZ8uawtlqJvGcUy5pmL6nGNWOdXylpGGO5wONHobegYw3e1pGkUOiLfJs7d/uvIVr5lC4ZvfqXdEpwE/MaSQ4hDnfHIqyRFTlPjWWh9qBvO+o8qzlrV+eo7uS70X+eNZOHxspyL/OZJpZW95k/naK2W81A9nzwdQ30LgtH95ncG74trozW1yOb/igbPQJEsQkwfeW/+6GLUvkh7cgdPtL423Yp110s2RVUu6//fuERug66JWlYCKg6kp2AWNOCf7Koo4yByUN8plZQ4u0hxbgIotKg+tc4aub+5vL+98Y8eHx4febu4MA0+4ATGc3YJqD7U+OoxMwux3pk+0SdqZtl7T6WMKUbcLwGRKCMp6aCtl8FCJ9LtlbDcOeP5jKa20Y3rsx/pjaiqY69NTeQ3fefO61NMBzz4PG31xlWC2N4LFRiS22foutG+xkW739Fltd259rHen7OFP3SL/aIv2zVYoMtU60d1pkvEbP0WN6UZuvy0LN702OKRL1iDXnvtrO5A3WziRzy+OJ9YJtJ+uUf81c94xFhdigC9Fcq2d3buWf6s1Y5kucwYSq82vBvQP4Y3rEOCKwwEvxY70N4QSi/kphJ4v6j/06SKrGCabpf76t7+CagGRitnIUrYzgcLuh1yvs0grb0Zei3PnKhCuBX3jMpaG5t0eiu92xtrOd5bjeT52JBLlGRyK3PPN2VOWouG0Y3hi4rbT+ipdq9v3+KF+ayzbIw/t+u3fqU/6mDK4o5IWU4fO5RvsjigPAVgWB46GWDTf/Y6aavvlPPfbNvw==&lt;/diagram&gt;&lt;/mxfile&gt;">
+    <style type="text/css">
+        @supports (color: light-dark(#000, #fff)) { #ge-svg-fJaSH_a1BiYd7_5tR7Y- { --ge-adaptive-bg: light-dark(#ffffff, var(--ge-dark-color, #121212)); } }
+    </style>
+    <defs/>
+    <g>
+        <g data-cell-id="0">
+            <g data-cell-id="1">
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-1">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="166.4" y="40" width="495" height="495" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-6">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 51.4 263.33 L 171.4 210" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-2">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="36.4" cy="247.5" rx="7.499999999999999" ry="7.499999999999999" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                        <path d="M 36.4 255 L 36.4 280 M 36.4 260 L 21.4 260 M 36.4 260 L 51.4 260 M 36.4 280 L 21.4 300 M 36.4 280 L 51.4 300" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                    <g>
+                        <g transform="scale(0.9999999999999999)">
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 307px; margin-left: 36px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                                Radiographer
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="36" y="319" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                                    Radiographer
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-8">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 741.4 323.27 L 626.4 195" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-12">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 741.4 345.81 L 601.4 400" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-3">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="756.4" cy="317.5" rx="7.499999999999999" ry="7.499999999999999" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                        <path d="M 756.4 325 L 756.4 350 M 756.4 330 L 741.4 330 M 756.4 330 L 771.4 330 M 756.4 350 L 741.4 370 M 756.4 350 L 771.4 370" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                    <g>
+                        <g transform="scale(0.9999999999999999)">
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 377px; margin-left: 756px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                                Radiologist
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="756" y="389" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                                    Radiologist
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-35">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 250.99 190.81 L 355.82 133.07" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                        <path d="M 360.42 130.54 L 355.98 136.98 L 355.82 133.07 L 352.6 130.85 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                    <g data-cell-id="LrLahktj9a__yu4Hibg4-49">
+                        <g>
+                            <g transform="scale(0.9999999999999999)rotate(-30 295.8595002650386 152.59090083982653)">
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 153px; margin-left: 296px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                                <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; background-color: var(--ge-adaptive-bg, #ffffff); white-space: nowrap; ">
+                                                    &lt;&lt;include&gt;&gt;
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="296" y="156" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                                        &lt;&lt;include&gt;&gt;
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-36">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 257.9 221.61 L 335.27 243.28" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                        <path d="M 340.32 244.7 L 332.64 246.18 L 335.27 243.28 L 334.53 239.44 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                    <g data-cell-id="LrLahktj9a__yu4Hibg4-50">
+                        <g>
+                            <g transform="scale(0.9999999999999999)rotate(15 304.875116077229 221.1146851387541)">
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 221px; margin-left: 305px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                                <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; background-color: var(--ge-adaptive-bg, #ffffff); white-space: nowrap; ">
+                                                    &lt;&lt;include&gt;&gt;
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="305" y="224" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                                        &lt;&lt;include&gt;&gt;
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-4">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="216.4" cy="210" rx="44.99999999999999" ry="29.999999999999996" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                    <g>
+                        <g transform="scale(0.9999999999999999)">
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 88px; height: 1px; padding-top: 210px; margin-left: 172px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:88px;height:56px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:44px;height:56px;shape-outside:polygon(63.79% 0.05%, 51.14% 2.94%, 37.56% 7.57%, 25.73% 13.17%, 15.83% 19.57%, 7.98% 26.62%, 2.31% 34.14%, 0.05% 41.99%, 0.05% 50%, 0.05% 58.01%, 2.31% 65.86%, 7.98% 73.38%, 15.83% 80.43%, 25.73% 86.83%, 37.56% 92.43%, 51.14% 97.06%, 63.79% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:44px;height:56px;shape-outside:polygon(36.21% 0.05%, 48.86% 2.94%, 62.44% 7.57%, 74.27% 13.17%, 84.17% 19.57%, 92.02% 26.62%, 97.69% 34.14%, 99.95% 41.99%, 99.95% 50%, 99.95% 58.01%, 97.69% 65.86%, 92.02% 73.38%, 84.17% 80.43%, 74.27% 86.83%, 62.44% 92.43%, 48.86% 97.06%, 36.21% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:14px;pointer-events:none;"></div>
+                                                    Upload MRI scan
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="216" y="193" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                                    <tspan x="216" y="193"></tspan>
+                                    <tspan x="216" y="207"></tspan>
+                                    <tspan x="216" y="221">
+                                        Upload MRI
+                                    </tspan>
+                                    <tspan x="216" y="235">
+                                        scan
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-27">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 506.4 195 L 404.48 379.43" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                        <path d="M 401.94 384.02 L 402.26 376.2 L 404.48 379.43 L 408.39 379.59 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                    <g data-cell-id="LrLahktj9a__yu4Hibg4-54">
+                        <g>
+                            <g transform="scale(0.9999999999999999)rotate(-60 468.5622678355353 283.18371745802074)">
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 283px; margin-left: 469px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                                <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; background-color: var(--ge-adaptive-bg, #ffffff); white-space: nowrap; ">
+                                                    &lt;&lt;include&gt;&gt;
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="469" y="286" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                                        &lt;&lt;include&gt;&gt;
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-7">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="566.4" cy="195" rx="59.99999999999999" ry="44.99999999999999" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                    <g>
+                        <g transform="scale(0.9999999999999999)">
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 195px; margin-left: 507px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:118px;height:86px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:59px;height:86px;shape-outside:polygon(70.98% 0.05%, 66.45% 0.6%, 51.42% 4.03%, 37.91% 8.56%, 26.15% 14.03%, 16.3% 20.28%, 8.5% 27.16%, 2.86% 34.51%, 0.05% 42.18%, 0.05% 50%, 0.05% 57.82%, 2.86% 65.49%, 8.5% 72.84%, 16.3% 79.72%, 26.15% 85.97%, 37.91% 91.44%, 51.42% 95.97%, 66.45% 99.4%, 70.98% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:59px;height:86px;shape-outside:polygon(29.02% 0.05%, 33.55% 0.6%, 48.58% 4.03%, 62.09% 8.56%, 73.85% 14.03%, 83.7% 20.28%, 91.5% 27.16%, 97.14% 34.51%, 99.95% 42.18%, 99.95% 50%, 99.95% 57.82%, 97.14% 65.49%, 91.5% 72.84%, 83.7% 79.72%, 73.85% 85.97%, 62.09% 91.44%, 48.58% 95.97%, 33.55% 99.4%, 29.02% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:15px;pointer-events:none;"></div>
+                                                    Review patient MRI scan and generated segmentation
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="566" y="171" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                                    <tspan x="566" y="171"></tspan>
+                                    <tspan x="566" y="185"></tspan>
+                                    <tspan x="566" y="199">
+                                        Review patient MRI
+                                    </tspan>
+                                    <tspan x="566" y="213">
+                                        scan and generated
+                                    </tspan>
+                                    <tspan x="566" y="227">
+                                        segmentation
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-60">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 579.39 278.96 L 566.4 240" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                        <path d="M 581.05 283.94 L 575.51 278.41 L 579.39 278.96 L 582.15 276.19 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                    <g data-cell-id="LrLahktj9a__yu4Hibg4-61">
+                        <g>
+                            <g transform="scale(0.9999999999999999)">
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 263px; margin-left: 582px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                                <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; background-color: var(--ge-adaptive-bg, #ffffff); white-space: nowrap; ">
+                                                    &lt;&lt;include&gt;&gt;
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="582" y="267" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                                        &lt;&lt;include&gt;&gt;
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-9">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="581.4" cy="320" rx="49.99999999999999" ry="34.99999999999999" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                    <g>
+                        <g transform="scale(0.9999999999999999)">
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 98px; height: 1px; padding-top: 320px; margin-left: 532px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:98px;height:66px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:49px;height:66px;shape-outside:polygon(66.07% 0.05%, 51.25% 3.41%, 37.7% 8%, 25.9% 13.54%, 16.02% 19.88%, 8.19% 26.85%, 2.53% 34.3%, 0.05% 42.07%, 0.05% 50%, 0.05% 57.93%, 2.53% 65.7%, 8.19% 73.15%, 16.02% 80.12%, 25.9% 86.46%, 37.7% 92%, 51.25% 96.59%, 66.07% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:49px;height:66px;shape-outside:polygon(33.93% 0.05%, 48.75% 3.41%, 62.3% 8%, 74.1% 13.54%, 83.98% 19.88%, 91.81% 26.85%, 97.47% 34.3%, 99.95% 42.07%, 99.95% 50%, 99.95% 57.93%, 97.47% 65.7%, 91.81% 73.15%, 83.98% 80.12%, 74.1% 86.46%, 62.3% 92%, 48.75% 96.59%, 33.93% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:19px;pointer-events:none;"></div>
+                                                    View tumor measurements
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="581" y="303" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                                    <tspan x="581" y="303"></tspan>
+                                    <tspan x="581" y="317"></tspan>
+                                    <tspan x="581" y="331">
+                                        View tumor
+                                    </tspan>
+                                    <tspan x="581" y="345">
+                                        measurements
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-25">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 511.4 400 L 407.71 385.86" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                        <path d="M 402.51 385.15 L 409.92 382.63 L 407.71 385.86 L 408.97 389.56 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                    <g data-cell-id="LrLahktj9a__yu4Hibg4-53">
+                        <g>
+                            <g transform="scale(0.9999999999999999)">
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 404px; margin-left: 468px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                                <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; background-color: var(--ge-adaptive-bg, #ffffff); white-space: nowrap; ">
+                                                    <span style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                                                        &lt;&lt;include&gt;&gt;
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="468" y="407" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                                        &lt;&lt;include&gt;&gt;
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-11">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="556.4" cy="400" rx="44.99999999999999" ry="29.999999999999996" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                    <g>
+                        <g transform="scale(0.9999999999999999)">
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 88px; height: 1px; padding-top: 400px; margin-left: 512px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:88px;height:56px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:44px;height:56px;shape-outside:polygon(63.79% 0.05%, 51.14% 2.94%, 37.56% 7.57%, 25.73% 13.17%, 15.83% 19.57%, 7.98% 26.62%, 2.31% 34.14%, 0.05% 41.99%, 0.05% 50%, 0.05% 58.01%, 2.31% 65.86%, 7.98% 73.38%, 15.83% 80.43%, 25.73% 86.83%, 37.56% 92.43%, 51.14% 97.06%, 63.79% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:44px;height:56px;shape-outside:polygon(36.21% 0.05%, 48.86% 2.94%, 62.44% 7.57%, 74.27% 13.17%, 84.17% 19.57%, 92.02% 26.62%, 97.69% 34.14%, 99.95% 41.99%, 99.95% 50%, 99.95% 58.01%, 97.69% 65.86%, 92.02% 73.38%, 84.17% 80.43%, 74.27% 86.83%, 62.44% 92.43%, 48.86% 97.06%, 36.21% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:14px;pointer-events:none;"></div>
+                                                    Create final report
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="556" y="383" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                                    <tspan x="556" y="383"></tspan>
+                                    <tspan x="556" y="397"></tspan>
+                                    <tspan x="556" y="411">
+                                        Create final
+                                    </tspan>
+                                    <tspan x="556" y="425">
+                                        report
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-14">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="361.4" cy="385" rx="39.99999999999999" ry="29.999999999999996" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                    <g>
+                        <g transform="scale(0.9999999999999999)">
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 78px; height: 1px; padding-top: 385px; margin-left: 322px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:78px;height:56px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:39px;height:56px;shape-outside:polygon(63.69% 0.05%, 51% 2.94%, 37.38% 7.57%, 25.52% 13.17%, 15.59% 19.57%, 7.72% 26.62%, 2.03% 34.14%, 0.05% 41.99%, 0.05% 50%, 0.05% 58.01%, 2.03% 65.86%, 7.72% 73.38%, 15.59% 80.43%, 25.52% 86.83%, 37.38% 92.43%, 51% 97.06%, 63.69% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:39px;height:56px;shape-outside:polygon(36.31% 0.05%, 49% 2.94%, 62.62% 7.57%, 74.48% 13.17%, 84.41% 19.57%, 92.28% 26.62%, 97.97% 34.14%, 99.95% 41.99%, 99.95% 50%, 99.95% 58.01%, 97.97% 65.86%, 92.28% 73.38%, 84.41% 80.43%, 74.48% 86.83%, 62.62% 92.43%, 49% 97.06%, 36.31% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:21px;pointer-events:none;"></div>
+                                                    Log in
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="361" y="375" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                                    <tspan x="361" y="375"></tspan>
+                                    <tspan x="361" y="389"></tspan>
+                                    <tspan x="361" y="403">
+                                        Log in
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-20">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 51.4 501.82 L 201.4 470" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-17">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="36.4" cy="482.5" rx="7.499999999999999" ry="7.499999999999999" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                        <path d="M 36.4 490 L 36.4 515 M 36.4 495 L 21.4 495 M 36.4 495 L 51.4 495 M 36.4 515 L 21.4 535 M 36.4 515 L 51.4 535" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                    <g>
+                        <g transform="scale(0.9999999999999999)">
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 542px; margin-left: 36px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                                sys admin
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="36" y="554" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                                    sys admin
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-22">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 266.97 443.08 L 317.05 389.65" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                        <path d="M 320.64 385.82 L 318.4 393.32 L 317.05 389.65 L 313.3 388.53 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                    <g data-cell-id="LrLahktj9a__yu4Hibg4-23">
+                        <g>
+                            <g transform="scale(0.9999999999999999)rotate(-45 295.0191947998144 399.4837399441551)">
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 399px; margin-left: 295px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                                <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; background-color: var(--ge-adaptive-bg, #ffffff); white-space: nowrap; ">
+                                                    &lt;&lt;include&gt;&gt;
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="295" y="403" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                                        &lt;&lt;include&gt;&gt;
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-19">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="241.4" cy="470" rx="39.99999999999999" ry="34.99999999999999" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                    <g>
+                        <g transform="scale(0.9999999999999999)">
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 78px; height: 1px; padding-top: 470px; margin-left: 202px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:78px;height:66px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:39px;height:66px;shape-outside:polygon(65.89% 0.05%, 51% 3.41%, 37.38% 8%, 25.52% 13.54%, 15.59% 19.88%, 7.72% 26.85%, 2.03% 34.3%, 0.05% 42.07%, 0.05% 50%, 0.05% 57.93%, 2.03% 65.7%, 7.72% 73.15%, 15.59% 80.12%, 25.52% 86.46%, 37.38% 92%, 51% 96.59%, 65.89% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:39px;height:66px;shape-outside:polygon(34.11% 0.05%, 49% 3.41%, 62.62% 8%, 74.48% 13.54%, 84.41% 19.88%, 92.28% 26.85%, 97.97% 34.3%, 99.95% 42.07%, 99.95% 50%, 99.95% 57.93%, 97.97% 65.7%, 92.28% 73.15%, 84.41% 80.12%, 74.48% 86.46%, 62.62% 92%, 49% 96.59%, 34.11% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:19px;pointer-events:none;"></div>
+                                                    Manage users
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="241" y="460" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                                    <tspan x="241" y="460"></tspan>
+                                    <tspan x="241" y="474"></tspan>
+                                    <tspan x="241" y="488">
+                                        Manage users
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-33">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="411.4" cy="130" rx="49.99999999999999" ry="29.999999999999996" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                    <g>
+                        <g transform="scale(0.9999999999999999)">
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 98px; height: 1px; padding-top: 130px; margin-left: 362px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:98px;height:56px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:49px;height:56px;shape-outside:polygon(63.88% 0.05%, 51.25% 2.94%, 37.7% 7.57%, 25.9% 13.17%, 16.02% 19.57%, 8.19% 26.62%, 2.53% 34.14%, 0.05% 41.99%, 0.05% 50%, 0.05% 58.01%, 2.53% 65.86%, 8.19% 73.38%, 16.02% 80.43%, 25.9% 86.83%, 37.7% 92.43%, 51.25% 97.06%, 63.88% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:49px;height:56px;shape-outside:polygon(36.12% 0.05%, 48.75% 2.94%, 62.3% 7.57%, 74.1% 13.17%, 83.98% 19.57%, 91.81% 26.62%, 97.47% 34.14%, 99.95% 41.99%, 99.95% 50%, 99.95% 58.01%, 97.47% 65.86%, 91.81% 73.38%, 83.98% 80.43%, 74.1% 86.83%, 62.3% 92.43%, 48.75% 97.06%, 36.12% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:14px;pointer-events:none;"></div>
+                                                    Preprocess uploaded scan
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="411" y="113" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                                    <tspan x="411" y="113"></tspan>
+                                    <tspan x="411" y="127"></tspan>
+                                    <tspan x="411" y="141">
+                                        Preprocess
+                                    </tspan>
+                                    <tspan x="411" y="155">
+                                        uploaded scan
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-34">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="401.4" cy="245" rx="59.99999999999999" ry="39.99999999999999" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                    <g>
+                        <g transform="scale(0.9999999999999999)">
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 245px; margin-left: 342px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:118px;height:76px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:59px;height:76px;shape-outside:polygon(68.8% 0.05%, 66.45% 0.32%, 51.42% 3.76%, 37.91% 8.32%, 26.15% 13.82%, 16.3% 20.11%, 8.5% 27.03%, 2.86% 34.42%, 0.05% 42.13%, 0.05% 50%, 0.05% 57.87%, 2.86% 65.58%, 8.5% 72.97%, 16.3% 79.89%, 26.15% 86.18%, 37.91% 91.68%, 51.42% 96.24%, 66.45% 99.68%, 68.8% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:59px;height:76px;shape-outside:polygon(31.2% 0.05%, 33.55% 0.32%, 48.58% 3.76%, 62.09% 8.32%, 73.85% 13.82%, 83.7% 20.11%, 91.5% 27.03%, 97.14% 34.42%, 99.95% 42.13%, 99.95% 50%, 99.95% 57.87%, 97.14% 65.58%, 91.5% 72.97%, 83.7% 79.89%, 73.85% 86.18%, 62.09% 91.68%, 48.58% 96.24%, 33.55% 99.68%, 31.2% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:7px;pointer-events:none;"></div>
+                                                    Generate segmentation mask and tumor measurements
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="401" y="214" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                                    <tspan x="401" y="214"></tspan>
+                                    <tspan x="401" y="228"></tspan>
+                                    <tspan x="401" y="242">
+                                        Generate
+                                    </tspan>
+                                    <tspan x="401" y="256">
+                                        segmentation mask
+                                    </tspan>
+                                    <tspan x="401" y="270">
+                                        and tumor
+                                    </tspan>
+                                    <tspan x="401" y="284">
+                                        measurements
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-39">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 235.43 237.19 L 323.59 363.1" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                        <path d="M 326.6 367.4 L 319.72 363.68 L 323.59 363.1 L 325.45 359.66 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                    <g data-cell-id="LrLahktj9a__yu4Hibg4-51">
+                        <g>
+                            <g transform="scale(0.9999999999999999)rotate(60 270.46915085547516 298.6885787599001)">
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 299px; margin-left: 270px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                                <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; background-color: var(--ge-adaptive-bg, #ffffff); white-space: nowrap; ">
+                                                    &lt;&lt;include&gt;&gt;
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="270" y="302" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                                        &lt;&lt;include&gt;&gt;
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-41">
+                    <g>
+                        <rect x="341.4" y="0" width="140" height="30" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g transform="scale(0.9999999999999999)">
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 138px; height: 1px; padding-top: 15px; margin-left: 342px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                CEREBRO SYSTEM
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="411" y="19" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                                    CEREBRO SYSTEM
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-44">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 741.4 516.79 L 616.4 490" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-42">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="756.4" cy="497.5" rx="7.499999999999999" ry="7.499999999999999" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                        <path d="M 756.4 505 L 756.4 530 M 756.4 510 L 741.4 510 M 756.4 510 L 771.4 510 M 756.4 530 L 741.4 550 M 756.4 530 L 771.4 550" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                    <g>
+                        <g transform="scale(0.9999999999999999)">
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 557px; margin-left: 756px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                                Referring clinician
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="756" y="569" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                                    Referring clinician
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-45">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 496.4 490 L 366.97 418.09" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                        <path d="M 362.38 415.54 L 370.2 415.88 L 366.97 418.09 L 366.8 422 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                    <g data-cell-id="LrLahktj9a__yu4Hibg4-52">
+                        <g>
+                            <g transform="scale(0.9999999999999999)rotate(30 434.9159926896775 466.598112832452)">
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 467px; margin-left: 435px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                                <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; background-color: var(--ge-adaptive-bg, #ffffff); white-space: nowrap; ">
+                                                    <span style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                                                        &lt;&lt;include&gt;&gt;
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="435" y="470" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                                        &lt;&lt;include&gt;&gt;
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-43">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="556.4" cy="490" rx="59.99999999999999" ry="39.99999999999999" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                    <g>
+                        <g transform="scale(0.9999999999999999)">
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 490px; margin-left: 497px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:118px;height:76px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:59px;height:76px;shape-outside:polygon(68.8% 0.05%, 66.45% 0.32%, 51.42% 3.76%, 37.91% 8.32%, 26.15% 13.82%, 16.3% 20.11%, 8.5% 27.03%, 2.86% 34.42%, 0.05% 42.13%, 0.05% 50%, 0.05% 57.87%, 2.86% 65.58%, 8.5% 72.97%, 16.3% 79.89%, 26.15% 86.18%, 37.91% 91.68%, 51.42% 96.24%, 66.45% 99.68%, 68.8% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:59px;height:76px;shape-outside:polygon(31.2% 0.05%, 33.55% 0.32%, 48.58% 3.76%, 62.09% 8.32%, 73.85% 13.82%, 83.7% 20.11%, 91.5% 27.03%, 97.14% 34.42%, 99.95% 42.13%, 99.95% 50%, 99.95% 57.87%, 97.14% 65.58%, 91.5% 72.97%, 83.7% 79.89%, 73.85% 86.18%, 62.09% 91.68%, 48.58% 96.24%, 33.55% 99.68%, 31.2% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:24px;pointer-events:none;"></div>
+                                                    View final radiologist report
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="556" y="473" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                                    <tspan x="556" y="473"></tspan>
+                                    <tspan x="556" y="487"></tspan>
+                                    <tspan x="556" y="501">
+                                        View final radiologist
+                                    </tspan>
+                                    <tspan x="556" y="515">
+                                        report
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-55">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="331.4" cy="90" rx="39.99999999999999" ry="29.999999999999996" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                    <g>
+                        <g transform="scale(0.9999999999999999)">
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 78px; height: 1px; padding-top: 90px; margin-left: 292px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:78px;height:88px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:39px;height:54px;shape-outside:polygon(0.05% 25.93%, 99.95% 25.93%, 82.6% 26.73%, 66.16% 29.04%, 51% 32.68%, 37.38% 37.48%, 25.52% 43.29%, 15.59% 49.93%, 7.72% 57.23%, 2.03% 65.04%, 0.05% 73.18%, 0.05% 81.48%, 0.05% 89.79%, 2.03% 97.93%, 3.54% 99.95%, 0.05% 99.95%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:39px;height:54px;shape-outside:polygon(99.95% 25.93%, 0.05% 25.93%, 17.4% 26.73%, 33.84% 29.04%, 49% 32.68%, 62.62% 37.48%, 74.48% 43.29%, 84.41% 49.93%, 92.28% 57.23%, 97.97% 65.04%, 99.95% 73.18%, 99.95% 81.48%, 99.95% 89.79%, 97.97% 97.93%, 96.46% 99.95%, 99.95% 99.95%);shape-margin:2px;pointer-events:none;"></div>
+                                                    Anonymize scan during upload
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="331" y="73" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                                    <tspan x="331" y="73"></tspan>
+                                    <tspan x="331" y="87">
+                                        Anonymize
+                                    </tspan>
+                                    <tspan x="331" y="101">
+                                        scan during
+                                    </tspan>
+                                    <tspan x="331" y="115">
+                                        upload
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-58">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 216.4 180 L 285.02 102.39" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                        <path d="M 288.5 98.46 L 286.48 106.02 L 285.02 102.39 L 281.24 101.38 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                    <g data-cell-id="LrLahktj9a__yu4Hibg4-59">
+                        <g>
+                            <g transform="scale(0.9999999999999999)rotate(-45 232.51503362719654 136.87996473243072)">
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 137px; margin-left: 233px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                                <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; background-color: var(--ge-adaptive-bg, #ffffff); white-space: nowrap; ">
+                                                    <span style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                                                        &lt;&lt;include&gt;&gt;
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="233" y="140" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                                        &lt;&lt;include&gt;&gt;
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-62">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="581.4" cy="75" rx="49.99999999999999" ry="29.999999999999996" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                    <g>
+                        <g transform="scale(0.9999999999999999)">
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 98px; height: 1px; padding-top: 75px; margin-left: 532px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:98px;height:56px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:49px;height:56px;shape-outside:polygon(63.88% 0.05%, 51.25% 2.94%, 37.7% 7.57%, 25.9% 13.17%, 16.02% 19.57%, 8.19% 26.62%, 2.53% 34.14%, 0.05% 41.99%, 0.05% 50%, 0.05% 58.01%, 2.53% 65.86%, 8.19% 73.38%, 16.02% 80.43%, 25.9% 86.83%, 37.7% 92.43%, 51.25% 97.06%, 63.88% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:49px;height:56px;shape-outside:polygon(36.12% 0.05%, 48.75% 2.94%, 62.3% 7.57%, 74.1% 13.17%, 83.98% 19.57%, 91.81% 26.62%, 97.47% 34.14%, 99.95% 41.99%, 99.95% 50%, 99.95% 58.01%, 97.47% 65.86%, 91.81% 73.38%, 83.98% 80.43%, 74.1% 86.83%, 62.3% 92.43%, 48.75% 97.06%, 36.12% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:3px;pointer-events:none;"></div>
+                                                    Adjust or reject segmentation
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="581" y="58" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                                    <tspan x="581" y="58"></tspan>
+                                    <tspan x="581" y="72"></tspan>
+                                    <tspan x="581" y="86">
+                                        Adjust or reject
+                                    </tspan>
+                                    <tspan x="581" y="100">
+                                        segmentation
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="LrLahktj9a__yu4Hibg4-64">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 581.4 105 L 572.59 144.33" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                        <path d="M 571.44 149.45 L 569.56 141.85 L 572.59 144.33 L 576.39 143.38 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+                    </g>
+                    <g data-cell-id="LrLahktj9a__yu4Hibg4-65">
+                        <g>
+                            <g transform="scale(0.9999999999999999)rotate(15 576.7210188184467 130.30708793657493)">
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="101%" height="101%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 130px; margin-left: 577px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                                <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; background-color: var(--ge-adaptive-bg, #ffffff); white-space: nowrap; ">
+                                                    &lt;&lt;extend&gt;&gt;
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="577" y="134" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                                        &lt;&lt;extend&gt;&gt;
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+    <switch>
+        <g requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"/>
+        <a transform="translate(0,-5)" xlink:href="https://www.drawio.com/doc/faq/svg-export-text-problems" target="_blank">
+            <text text-anchor="middle" font-size="10px" x="50%" y="100%">
+                Text is not SVG - cannot display
+            </text>
+        </a>
+    </switch>
+</svg>
