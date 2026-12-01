@@ -49,6 +49,8 @@ INSTALLED_APPS = [
     
     # REST framework
     "rest_framework",
+    'crispy_forms',
+    'crispy_bootstrap5',
     
     # Apps
     "apps.accounts.apps.AccountsConfig",
@@ -66,6 +68,8 @@ MIDDLEWARE = [
 ]
 
 ROOT_URLCONF = 'config.urls'
+
+AUTH_USER_MODEL = 'accounts.User'
 
 TEMPLATES = [
     {
@@ -145,3 +149,6 @@ MAILERS = {
         'BACKEND': 'django.core.mail.backends.console.EmailBackend',
     },
 }
+
+CRISPY_ALLOWED_TEMPLATE_PACKS = "bootstrap5"
+CRISPY_TEMPLATE_PACK = "bootstrap5"

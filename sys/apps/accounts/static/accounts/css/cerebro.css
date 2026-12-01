@@ -1,0 +1,101 @@
+/* Cerebro theme: colors taken from the logo */
+:root {
+  --cerebro-navy: #0d2633;
+  --cerebro-teal: #006678;
+  --cerebro-teal-dark: #004f5d;
+  --cerebro-blue: #4fa8ff;
+  --cerebro-gradient: linear-gradient(90deg, var(--cerebro-teal), var(--cerebro-blue));
+
+  --bs-body-color: var(--cerebro-navy);
+  --bs-body-bg: #f4f8fb;
+  --bs-primary: #006678;
+  --bs-primary-rgb: 0, 102, 120;
+  --bs-link-color: #006678;
+  --bs-link-color-rgb: 0, 102, 120;
+  --bs-link-hover-color: #004f5d;
+  --bs-link-hover-color-rgb: 0, 79, 93;
+}
+
+/* Header */
+.cerebro-header {
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(13, 38, 51, 0.08);
+}
+
+.cerebro-header::after {
+  content: "";
+  display: block;
+  height: 4px;
+  background: var(--cerebro-gradient);
+}
+
+.cerebro-logo {
+  display: block;
+  height: 48px;
+  width: auto;
+}
+
+.cerebro-user {
+  color: var(--cerebro-navy);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.cerebro-user:hover {
+  color: var(--cerebro-teal);
+}
+
+/* Buttons */
+.btn-primary {
+  --bs-btn-bg: var(--cerebro-teal);
+  --bs-btn-border-color: var(--cerebro-teal);
+  --bs-btn-hover-bg: var(--cerebro-teal-dark);
+  --bs-btn-hover-border-color: var(--cerebro-teal-dark);
+  --bs-btn-active-bg: var(--cerebro-navy);
+  --bs-btn-active-border-color: var(--cerebro-navy);
+  --bs-btn-disabled-bg: var(--cerebro-teal);
+  --bs-btn-disabled-border-color: var(--cerebro-teal);
+  --bs-btn-focus-shadow-rgb: 79, 168, 255;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--cerebro-teal);
+  --bs-btn-border-color: var(--cerebro-teal);
+  --bs-btn-hover-bg: var(--cerebro-teal);
+  --bs-btn-hover-border-color: var(--cerebro-teal);
+  --bs-btn-active-bg: var(--cerebro-teal-dark);
+  --bs-btn-active-border-color: var(--cerebro-teal-dark);
+  --bs-btn-focus-shadow-rgb: 79, 168, 255;
+}
+
+/* Forms */
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+  border-color: var(--cerebro-blue);
+  box-shadow: 0 0 0 0.25rem rgba(79, 168, 255, 0.25);
+}
+
+.form-check-input:checked {
+  background-color: var(--cerebro-teal);
+  border-color: var(--cerebro-teal);
+}
+
+/* Footer */
+.cerebro-footer {
+  background: var(--cerebro-navy);
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.cerebro-footer::before {
+  content: "";
+  display: block;
+  height: 4px;
+  background: var(--cerebro-gradient);
+}
+
+.cerebro-footer-logo {
+  display: block;
+  height: 36px;
+  width: auto;
+}
